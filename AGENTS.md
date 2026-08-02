@@ -19,6 +19,20 @@ användas som övningsyta.
 - Kör relevanta tester eller `npm run build` efter ändringar.
 - Använd feature branches för större övningar och funktioner.
 
+## Kvalitetskontroller
+
+- Granska squiggly lines och rapporterade regler från SonarQube for IDE innan en ändring
+  anses klar.
+- När SonarQube for IDE rapporterar en regel ska regel-id:t och rekommendationen läsas,
+  exempelvis `typescript:S5914`, och problemet åtgärdas eller motiveras tydligt.
+- SonarQube for IDE utan Connected Mode är en lokal kontroll och ersätter inte en
+  SonarQube-analys i CI.
+- Använd [SonarQube Connected Mode](https://docs.sonarsource.com/sonarqube-server/2025.2/user-guide/connected-mode)
+  när projektet senare kopplas till en server eller ett SonarQube Cloud-projekt för att
+  synkronisera Quality Profile och regler.
+- Kör projektets lokala kvalitetskontroller före avslut när de är relevanta:
+  `npm run lint`, `npm run stylelint`, `npm run format:check`, `npm test` och `npm run build`.
+
 ## Teknisk riktning
 
 - Projektet använder Angular med standalone components och TypeScript.
@@ -43,7 +57,12 @@ backendintegration om användaren arbetar med en övning i layout eller komponen
 ## Git
 
 - `main` är stabil basbranch.
-- Skapa en namngiven feature branch för ändringar, till exempel `feature/app-shell`.
+- Branchnamn följer formatet `<type>/<scope>-<kort-beskrivning>`.
+- Tillåtna typer är `feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `style` och `perf`.
+- Använd kebab-case i scope och beskrivning, till exempel `feat/app-shell` eller
+  `fix/timer-reset`.
+- Träningsövningar namnges efter vad övningen bygger, inte efter ett generiskt nummer.
+- Föreslå branchens scope och beskrivning efter att övningens mål är bestämt.
 - Commit och push endast när användaren ber om det eller bekräftar det.
 - Förstör inte användarens befintliga ändringar.
 

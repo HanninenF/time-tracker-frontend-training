@@ -1,7 +1,8 @@
-const tseslint = require('typescript-eslint');
 const angular = require('angular-eslint');
+const tseslint = require('typescript-eslint');
+const { defineConfig } = require('eslint/config');
 
-module.exports = tseslint.config(
+module.exports = defineConfig(
   {
     ignores: ['dist/**', '.angular/**', 'node_modules/**'],
   },
