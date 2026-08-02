@@ -12,6 +12,8 @@
   --success: #76a94d;
   --success-soft: #e2f1d7;
   --shadow: 0 1rem 2.5rem rgb(29 41 37 / 0.06);
+  --line-height-body: 1.5;
+  --min-width-page: 20rem;
 }
 
 * {
@@ -23,7 +25,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: var(--min-width-page);
   margin: 0;
   background: var(--paper);
   color: var(--ink);
@@ -35,6 +37,6 @@ body {
     BlinkMacSystemFont,
     'Segoe UI',
     sans-serif;
-  line-height: 1.5;
+  line-height: var(--line-height-body);
   -webkit-font-smoothing: antialiased;
 }
