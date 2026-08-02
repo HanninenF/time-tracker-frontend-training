@@ -37,7 +37,11 @@ användas som övningsyta.
 
 - Projektet använder Angular med standalone components och TypeScript.
 - Frontendens struktur och presentation prioriteras före backend och affärslogik.
-- Använd semantisk HTML, responsiv CSS och tydliga tillgänglighetsattribut.
+- Bygg appen mobile-first: utgå från en mobilappslik upplevelse och utöka sedan för större
+  skärmar.
+- Välj komponenter, storlekar, klickytor och placeringar med touch och enhandsanvändning i
+  åtanke.
+- Använd semantisk HTML, responsiv SCSS och tydliga tillgänglighetsattribut.
 - Håll komponenter små och fokuserade när nya delar introduceras.
 - Undvik att lägga till bibliotek om uppgiften kan lösas med befintlig Angular-, HTML- eller CSS-funktionalitet.
 

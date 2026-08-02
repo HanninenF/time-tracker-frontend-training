@@ -17,13 +17,31 @@ Det här är en separat övningsversion av appen. Den ska byggas steg för steg 
 enkelt UI-skal till en komplett frontend. Poängen är inte att kopiera färdig kod, utan att
 förstå hur delarna hänger ihop och själv skriva så mycket som möjligt.
 
+## Mobile-first och app-lik upplevelse
+
+Time Tracker ska i första hand vara en mobilanpassad webbapplikation. När vi väljer
+komponenter, layout, storlekar och interaktioner ska vi tänka ungefär som när vi bygger en
+mobilapp, även om lösningen körs i webbläsaren.
+
+Det innebär att vi prioriterar:
+
+- tydlig och enkel information på små skärmar
+- touchvänliga knappar, fält och klickytor
+- en layout som fungerar bekvämt med en hand
+- korta flöden och få steg för vanliga handlingar
+- komponenter som känns som delar av en app, inte som ett traditionellt skrivbordsformulär
+- responsiv utökning för större skärmar utan att desktop-layouten styr mobilupplevelsen
+
+Mobile-first betyder inte att desktop ignoreras. Vi börjar med den minsta skärmen och
+bygger sedan ut layouten när det finns mer utrymme.
+
 Vi börjar med gränssnittet och lägger på funktionalitet successivt. Därför är det helt okej
 att knappar och formulär först bara är visuella. Beteendet kommer i senare övningar.
 
 ## Vad du får träna på
 
 - semantisk HTML och komponentstruktur
-- CSS, layout, responsiv design och design tokens
+- SCSS, layout, responsiv design, mobile-first och design tokens
 - Angular standalone components
 - inputs, outputs och komponentkommunikation
 - formulär och användarinteraktion
@@ -59,3 +77,7 @@ känns stabilt.
 
 Originalprojektet finns kvar separat i `time-tracker`. Den här mappen är träningsytan och
 ska kunna utvecklas i egen takt utan att originalappen påverkas.
+
+## Relaterad dokumentation
+
+- [Arkitektur och persistens](./architecture.md)
