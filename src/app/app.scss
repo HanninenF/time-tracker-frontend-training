@@ -1,0 +1,13 @@
+.app-shell {
+  padding: var(--spacing-page);
+}
+
+.app-header {
+  display: grid;
+  justify-content: center;
+}
+
+.app-title {
+  margin: 0;
+  line-height: var(--line-height-body);
+}
